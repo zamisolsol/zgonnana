@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Guardian</title>
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=d55f35452ff090842c195b700168faa8&autoload=false"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="root"></div>
+    
+    <!-- 데이터 -->
+    <script type="text/babel" src="data/pollutionData.js"></script>
+    
+    <!-- 유틸리티 -->
+    <script type="text/babel" src="utils/mapUtils.js"></script>
+    
+    <!-- 컴포넌트들 -->
+    <script type="text/babel" src="components/Header.jsx"></script>
+    <script type="text/babel" src="components/Legend.jsx"></script>
+    <script type="text/babel" src="components/StatsOverlay.jsx"></script>
+    <script type="text/babel" src="components/FilterChips.jsx"></script>
+    <script type="text/babel" src="components/MapView.jsx"></script>
+    <script type="text/babel" src="components/MapControls.jsx"></script>
+    
+    <!-- 메인 앱 -->
+    <script type="text/babel" src="App.jsx"></script>
+    
+
+<!-- 렌더링 -->
+    <script type="text/babel">
+        ReactDOM.render(<App />, document.getElementById('root'));
+    </script>
+</body>
+</html>
