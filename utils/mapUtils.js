@@ -48,13 +48,8 @@ const mapUtils = {
             line-height: 1.2;
         `;
         
-        // 타입 아이콘
-        const icon = data.type === 'fishing' ? '🎣' : '🗑️';
-        
-        content.innerHTML = `
-            <div style="font-size: 14px; font-weight: 800;">${data.level}%</div>
-            <div style="font-size: 16px;">${icon}</div>
-        `;
+        // 숫자와 아이콘 제거 - 범례가 왼쪽 하단에 있음
+        content.innerHTML = ``;
         
         content.addEventListener('mouseenter', () => {
             content.style.transform = 'scale(1.3)';
